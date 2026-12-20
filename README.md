@@ -56,8 +56,8 @@ The PhonePe Transaction Analysis Dashboard is an interactive Power BI project de
 
 ## 📂 Project Files
 
-- `PhonePe Data Analysis Project.pbix` – Power BI dashboard file.
-- `Dashboard Screenshot.png` – Dashboard preview.
+- `PhonePe Analysis Project.pbix` – Power BI dashboard file.
+- `Dashboard.png` – Dashboard preview.
 
 ## 🚀 How to Use
 
